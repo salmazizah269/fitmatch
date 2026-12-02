@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FITMATCH - Find Your Fitness Match</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a:focus-visible,button:focus-visible{outline:2px solid #2DD4E8;outline-offset:3px}
+.nav-links a:hover{color:#BBF26E}
+.btn{transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+@media (max-width:1040px){.nav-links{order:3;width:100%;overflow-x:auto;gap:22px !important;padding-bottom:6px}}
+</style>
+</head>
+<body>
+<div id="top" style="background:#131A17;color:#F3F3EE;font-family:'Inter',system-ui,sans-serif;line-height:1.5">
+
+<!-- NAV -->
+<header style="background:#131A17">
+<div style="max-width:1200px;margin:0 auto;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;box-sizing:border-box">
+<a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#FFFFFF;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:26px;letter-spacing:.02em">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#BBF26E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><polyline points="7 14 10 11 13 14 17 9"></polyline></svg>
+FITMATCH
+</a>
+<nav class="nav-links" aria-label="Navigasi utama" style="display:flex;gap:26px;font-size:15px;font-weight:500;white-space:nowrap">
+<a href="#top" style="color:#D5DDD9;text-decoration:none">Beranda</a>
+<a href="#explore" style="color:#D5DDD9;text-decoration:none">Jenis</a>
+<a href="#match" style="color:#D5DDD9;text-decoration:none">Match Goal</a>
+<a href="#trainer" style="color:#D5DDD9;text-decoration:none">Trainer</a>
+<a href="#tempat" style="color:#D5DDD9;text-decoration:none">Tempat</a>
+<a href="#paket" style="color:#D5DDD9;text-decoration:none">Paket</a>
+<a href="#testimoni" style="color:#D5DDD9;text-decoration:none">Testimoni</a>
+<a href="#daftar" style="color:#BBF26E;text-decoration:none;font-weight:600">Daftar</a>
+</nav>
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:12px;border:1.5px solid #2DD4E8;color:#2DD4E8;text-decoration:none;font-weight:600;font-size:15px;box-sizing:border-box">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+Booking via Instagram
+</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section style="background:#131A17;padding:48px 0 96px">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:56px;align-items:center;box-sizing:border-box">
+<div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="display:inline-flex;align-self:flex-start;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:rgba(45,212,232,.12);color:#2DD4E8;font-size:14px;font-weight:600">
+<span style="width:8px;height:8px;border-radius:50%;background:#2DD4E8;display:inline-block"></span>
+Gym, kelas, dan trainer dalam satu tempat
+</div>
+<h1 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(42px,6.2vw,80px);line-height:1.02;letter-spacing:-.02em;color:#FFFFFF">Find Your <span style="color:#BBF26E">Fitness Match.</span></h1>
+<p style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:500;color:#2DD4E8">Your Fitness Journey Starts Here.</p>
+<p style="margin:0;font-size:18px;color:#C9D3CE;max-width:520px">Discover classes. Meet trainers. Move better. Temukan tempat olahraga, kelas, dan trainer yang cocok dengan tujuan, lokasi, dan anggaranmu.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:8px">
+<a class="btn" href="#explore" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:14px;background:#BBF26E;color:#131A17;text-decoration:none;font-weight:600;font-size:17px;box-sizing:border-box">Explore Fitness</a>
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:14px;border:1.5px solid #2DD4E8;color:#2DD4E8;text-decoration:none;font-weight:600;font-size:17px;box-sizing:border-box">Booking via Instagram</a>
+</div>
+</div>
+
+<div style="flex:1 1 380px;min-width:0">
+<div style="background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+<span style="font-size:14px;font-weight:600;color:#2DD4E8;letter-spacing:.04em">MATCH YOUR GOAL</span>
+<span style="padding:6px 14px;border-radius:999px;background:#BBF26E;color:#131A17;font-size:13px;font-weight:600">Memulai dari nol</span>
+</div>
+<div style="display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:#131A17">
+<div style="width:48px;height:48px;border-radius:14px;background:rgba(45,212,232,.14);color:#2DD4E8;display:flex;align-items:center;justify-content:center;flex:none">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><path d="M12 8v5M6 10l6 2 6-2M8 20l4-7 4 7"></path></svg>
+</div>
+<div><div style="font-weight:600;color:#FFFFFF">Find Your Class</div><div style="font-size:14px;color:#B7C2BD">Beginner Yoga dan Mat Pilates</div></div>
+</div>
+<div style="display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:#131A17">
+<div style="width:48px;height:48px;border-radius:14px;background:rgba(187,242,110,.14);color:#BBF26E;display:flex;align-items:center;justify-content:center;flex:none">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg>
+</div>
+<div><div style="font-weight:600;color:#FFFFFF">Find Your Trainer</div><div style="font-size:14px;color:#B7C2BD">Personal trainer privat untuk pemula</div></div>
+</div>
+<div style="display:flex;align-items:center;gap:16px;padding:16px;border-radius:18px;background:#131A17">
+<div style="width:48px;height:48px;border-radius:14px;background:rgba(45,212,232,.14);color:#2DD4E8;display:flex;align-items:center;justify-content:center;flex:none">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+</div>
+<div><div style="font-weight:600;color:#FFFFFF">Location Finder</div><div style="font-size:14px;color:#B7C2BD">Tempat terdekat dari lokasimu</div></div>
+</div>
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;background:#BBF26E;color:#131A17;text-decoration:none;font-weight:600;box-sizing:border-box">Pesan jadwal lewat Instagram</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EXPLORE ACTIVITIES -->
+<section id="explore" style="background:#F3F3EE;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:48px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">EXPLORE ACTIVITIES</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Satu platform untuk semua jenis olahraga</h2>
+<p style="margin:0;font-size:18px;color:#46524D">Tidak perlu mencari gym, studio yoga, atau instruktur secara terpisah. Semuanya ada di FITMATCH.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+
+<div style="flex:1 1 340px;min-width:0;background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:#131A17;color:#BBF26E;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px">Gym &amp; Fitness Center</h3>
+<p style="margin:0;color:#46524D">Pencarian gym berdasarkan lokasi, lengkap dengan fasilitas dan harga membership.</p>
+<p style="margin:0;font-size:14px;font-weight:600;color:#0B6E7A">Paket harian, mingguan, bulanan</p>
+</div>
+
+<div style="flex:1 1 340px;min-width:0;background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:#131A17;color:#2DD4E8;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><path d="M5 20c2-5 5-7 7-7s5 2 7 7M12 13v-3"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px">Pilates Class</h3>
+<p style="margin:0;color:#46524D">Reformer Pilates dan Mat Pilates, dengan jadwal kelas dan harga per sesi.</p>
+<p style="margin:0;font-size:14px;font-weight:600;color:#0B6E7A">Reformer · Mat</p>
+</div>
+
+<div style="flex:1 1 340px;min-width:0;background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:#131A17;color:#BBF26E;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><path d="M12 8v5M6 10l6 2 6-2M8 20l4-7 4 7"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px">Yoga Class</h3>
+<p style="margin:0;color:#46524D">Dari kelas pemula sampai gaya yang lebih dinamis, sesuai level dan suasana hatimu.</p>
+<p style="margin:0;font-size:14px;font-weight:600;color:#0B6E7A">Beginner · Vinyasa · Hatha</p>
+</div>
+
+<div style="flex:1 1 340px;min-width:0;background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:#131A17;color:#2DD4E8;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px">Personal Trainer</h3>
+<p style="margin:0;color:#46524D">Trainer profesional untuk latihan privat atau kelompok, dengan program sesuai targetmu.</p>
+<p style="margin:0;font-size:14px;font-weight:600;color:#0B6E7A">Privat · Kelompok</p>
+</div>
+
+<div style="flex:1 1 340px;min-width:0;background:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:#131A17;color:#BBF26E;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px">Trainer Datang ke Rumah</h3>
+<p style="margin:0;color:#46524D">Latihan privat di rumah atau lokasi pilihanmu, tanpa perlu ke gym. Cocok untuk jadwal padat atau kamu yang lebih nyaman berlatih sendiri.</p>
+<p style="margin:0;font-size:14px;font-weight:600;color:#0B6E7A">Home Visit · Privat</p>
+</div>
+
+<div style="flex:2 1 700px;min-width:0;background:#131A17;color:#F3F3EE;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box">
+<div style="width:52px;height:52px;border-radius:16px;background:rgba(187,242,110,.14);color:#BBF26E;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:22px;color:#FFFFFF">Specialized Fitness Classes</h3>
+<p style="margin:0;color:#C9D3CE">Coba kelas baru yang bikin olahraga terasa seru.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span style="padding:8px 16px;border-radius:999px;border:1px solid rgba(243,243,238,.25);font-size:14px">Zumba</span>
+<span style="padding:8px 16px;border-radius:999px;border:1px solid rgba(243,243,238,.25);font-size:14px">Indoor Cycling</span>
+<span style="padding:8px 16px;border-radius:999px;border:1px solid rgba(243,243,238,.25);font-size:14px">HIIT</span>
+<span style="padding:8px 16px;border-radius:999px;border:1px solid rgba(243,243,238,.25);font-size:14px">Strength Training</span>
+<span style="padding:8px 16px;border-radius:999px;border:1px solid rgba(243,243,238,.25);font-size:14px">Dance Fitness</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MATCH YOUR GOAL -->
+<section id="match" style="background:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:680px;margin-bottom:40px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">MATCH YOUR GOAL</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em;color:#FFFFFF">Bukan sekadar direktori. <span style="color:#BBF26E">Kami mencocokkanmu.</span></h2>
+<p style="margin:0;font-size:18px;color:#C9D3CE">Pilih tujuanmu, lalu FITMATCH merekomendasikan gym, kelas, dan trainer yang sesuai.</p>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px" id="goalButtons" role="group" aria-label="Pilih tujuan olahraga">
+
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 380px;min-width:0;background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#BBF26E">REKOMENDASI UNTUKMU</span>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:30px;line-height:1.15;color:#FFFFFF"><span id="curTitle"></span></h3>
+<p style="margin:0;color:#C9D3CE;font-size:17px"><span id="curDesc"></span></p>
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:inline-flex;align-self:flex-start;align-items:center;min-height:48px;padding:0 24px;border-radius:14px;background:#BBF26E;color:#131A17;text-decoration:none;font-weight:600;margin-top:8px;box-sizing:border-box">Booking via Instagram</a>
+</div>
+
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<div style="background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">KELAS YANG COCOK</span>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<span id="curClasses" style="display:contents"></span>
+</div>
+</div>
+<div style="background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">TRAINER</span>
+<span style="font-size:17px;color:#F3F3EE"><span id="curTrainer"></span></span>
+</div>
+<div style="background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">TEMPAT</span>
+<span style="font-size:17px;color:#F3F3EE"><span id="curPlace"></span></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section style="background:#FFFFFF;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:48px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">FITUR UNGGULAN</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Semua yang kamu butuhkan untuk mulai bergerak</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-5-5"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Find Your Class</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Cari kelas olahraga yang sesuai minatmu.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c1-4 4-6 8-6s7 2 8 6"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Find Your Trainer</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Temukan personal trainer sesuai spesialisasi.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="5"></circle><circle cx="12" cy="12" r="1"></circle></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Match Your Goal</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Rekomendasi berdasarkan target pribadimu.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Location Finder</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Cari tempat olahraga terdekat.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h6"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Compare Packages</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Bandingkan harga dan fasilitas.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Booking Schedule</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Pesan jadwal kelas lewat Instagram kami.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;background:#F3F3EE;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box">
+<div style="color:#0B6E7A"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 3 14.8 9 21 9.7 16.4 14 17.8 20.5 12 17.2 6.2 20.5 7.6 14 3 9.7 9.2 9"></polygon></svg></div>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:19px">Reviews &amp; Ratings</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Lihat ulasan dari pengguna lain.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- TRAINERS + PLACES -->
+<section id="trainer" style="background:#F3F3EE;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:40px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">FIND YOUR TRAINER</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Kenali trainer sesuai spesialisasinya</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;margin-bottom:80px">
+<div style="flex:1 1 300px;min-width:0;background:#FFFFFF;border-radius:24px;padding:24px;display:flex;gap:18px;align-items:center;box-sizing:border-box">
+<div style="width:72px;height:72px;border-radius:50%;background:#131A17;color:#BBF26E;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;flex:none">TR</div>
+<div><div style="font-weight:600;font-size:18px">Trainer I Club Gym</div><div style="color:#46524D;font-size:15px">11 trainer bersertifikat, pria dan wanita</div></div>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#FFFFFF;border-radius:24px;padding:24px;display:flex;gap:18px;align-items:center;box-sizing:border-box">
+<div style="width:72px;height:72px;border-radius:50%;background:#131A17;color:#2DD4E8;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;flex:none">TR</div>
+<div><div style="font-weight:600;font-size:18px">Instruktur FitDay Studio</div><div style="color:#46524D;font-size:15px">Pilates, yoga, zumba, dance, Pound Fit</div></div>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#FFFFFF;border-radius:24px;padding:24px;display:flex;gap:18px;align-items:center;box-sizing:border-box">
+<div style="width:72px;height:72px;border-radius:50%;background:#131A17;color:#BBF26E;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px;flex:none">TR</div>
+<div><div style="font-weight:600;font-size:18px">Personal Trainer Elite Gym</div><div style="color:#46524D;font-size:15px">Latihan privat dan program personal</div></div>
+</div>
+</div>
+
+<div id="tempat" style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:40px;scroll-margin-top:24px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">POPULAR FITNESS PLACES</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Tempat olahraga pilihan di Madiun</h2>
+<p style="margin:0;font-size:16px;color:#46524D">Harga dari sumber publik tahun 2025–2026 dan bisa berubah. Konfirmasi dulu lewat Instagram atau WhatsApp.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 250px;min-width:0;background:#131A17;color:#F3F3EE;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box">
+<div style="height:140px;border-radius:16px;overflow:hidden;margin-bottom:8px;background:#1B2520"><img src="images1.jpg" alt="I Club Gym" style="width:100%;height:140px;object-fit:cover;display:block"></div>
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#BBF26E">GYM · KOLAM RENANG</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:#FFFFFF">I Club Gym</span>
+<span style="color:#B7C2BD;font-size:14px">Jl. Bali No. 17, Kejuron</span>
+<span style="color:#E3E9E6;font-size:15px">Bulanan Rp250.000 · 3 bulan Rp500.000 · harian Rp22.000. Buka 06.00–22.00, ada 11 trainer bersertifikat.</span>
+</div>
+<div style="flex:1 1 250px;min-width:0;background:#131A17;color:#F3F3EE;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box">
+<div style="height:140px;border-radius:16px;overflow:hidden;margin-bottom:8px;background:#1B2520"><img src="images2.jpg" alt="Elite Gym Madiun" style="width:100%;height:140px;object-fit:cover;display:block"></div>
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">GYM · PERSONAL TRAINER</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:#FFFFFF">Elite Gym Madiun</span>
+<span style="color:#B7C2BD;font-size:14px">Jl. Pakel No. 15, Taman</span>
+<span style="color:#E3E9E6;font-size:15px">Bulanan Rp250.000 · 3 bulan Rp600.000 · 12 bulan Rp900.000. Buka 07.00–21.00, ada kelas Muay Thai.</span>
+</div>
+<div style="flex:1 1 250px;min-width:0;background:#131A17;color:#F3F3EE;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box">
+<div style="height:140px;border-radius:16px;overflow:hidden;margin-bottom:8px;background:#1B2520"><img src="images3.jpg" alt="FitDay Studio" style="width:100%;height:140px;object-fit:cover;display:block"></div>
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#BBF26E">STUDIO KHUSUS PEREMPUAN</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:#FFFFFF">FitDay Studio</span>
+<span style="color:#B7C2BD;font-size:14px">Jl. Tanjung Manis No. 3, Manisrejo, Taman</span>
+<span style="color:#E3E9E6;font-size:15px">Bulanan Rp450.000 (pendaftaran Rp100.000). Kelas pilates, yoga, zumba, dance, dan Pound Fit; ada kolam renang.</span>
+</div>
+<div style="flex:1 1 250px;min-width:0;background:#131A17;color:#F3F3EE;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box">
+<div style="height:140px;border-radius:16px;overflow:hidden;margin-bottom:8px;background:#1B2520"><img src="images4.jpg" alt="212 Muscle Art" style="width:100%;height:140px;object-fit:cover;display:block"></div>
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">GYM · SAUNA</span>
+<span style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;color:#FFFFFF">212 Muscle Art</span>
+<span style="color:#B7C2BD;font-size:14px">Jl. Letkol Suwarno No. 33, Mojorejo, Taman</span>
+<span style="color:#E3E9E6;font-size:15px">Perkiraan Rp200.000 bulan pertama, lalu Rp120.000 per bulan; harian Rp25.000. Buka 07.00–21.00.</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PACKAGES -->
+<section id="paket" style="background:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:40px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">FITNESS PACKAGES</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em;color:#FFFFFF">Pilih paket yang pas untuk ritmemu</h2>
+<p style="margin:0;font-size:18px;color:#C9D3CE">Bandingkan harga dan fasilitas sebelum memesan.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px" id="pkgButtons" role="group" aria-label="Pilih paket">
+
+</div>
+<div style="margin-top:28px;background:#1B2520;border:1px solid rgba(243,243,238,.1);border-radius:28px;padding:32px;display:flex;flex-wrap:wrap;gap:32px;box-sizing:border-box">
+<div style="flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#BBF26E">DETAIL PAKET</span>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:30px;line-height:1.15;color:#FFFFFF"><span id="detTitle"></span></h3>
+<p style="margin:0;color:#C9D3CE;font-size:17px"><span id="detDesc"></span></p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:8px">
+<a class="btn" id="detWa" href="#" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;background:#BBF26E;color:#131A17;text-decoration:none;font-weight:600;font-size:16px;box-sizing:border-box">Daftar paket ini via WhatsApp</a>
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;border:1.5px solid #2DD4E8;color:#2DD4E8;text-decoration:none;font-weight:600;font-size:16px;box-sizing:border-box">Booking via Instagram</a>
+</div>
+<span style="font-size:13px;color:#B7C2BD">Harga dari sumber publik 2025–2026 dan bisa berubah. Konfirmasi dulu sebelum membayar.</span>
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#2DD4E8">DAFTAR HARGA DI MADIUN</span>
+<span id="detRows" style="display:contents"></span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHY -->
+<section style="background:#F3F3EE;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:40px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">WHY FITMATCH</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Dibuat untuk semua yang ingin mulai bergerak</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px;padding:24px;border-top:3px solid #131A17;box-sizing:border-box">
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:20px">Semua dalam satu tempat</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Gym, studio, dan trainer tersedia di satu platform.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px;padding:24px;border-top:3px solid #131A17;box-sizing:border-box">
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:20px">Cocok dengan tujuanmu</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Rekomendasi dibuat berdasarkan target, bukan sekadar daftar.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px;padding:24px;border-top:3px solid #131A17;box-sizing:border-box">
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:20px">Sesuai anggaran</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Bandingkan paket dan harga dengan jelas.</p>
+</div>
+<div style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px;padding:24px;border-top:3px solid #131A17;box-sizing:border-box">
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:20px">Mudah dipesan</h3>
+<p style="margin:0;color:#46524D;font-size:15px">Booking jadwal cukup lewat Instagram.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimoni" style="background:#FFFFFF;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px;margin-bottom:40px">
+<span style="font-size:14px;font-weight:600;letter-spacing:.06em;color:#0B6E7A">TESTIMONIALS</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em">Kata mereka yang sudah menemukan match-nya</h2>
+<p style="margin:0;font-size:14px;color:#46524D;font-style:italic">Contoh tampilan. Ganti dengan ulasan pengguna asli sebelum dipublikasikan.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 300px;min-width:0;background:#F3F3EE;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
+<p style="margin:0;font-size:17px">Dulu bingung mau mulai dari mana. Lewat Match Your Goal, aku langsung ketemu kelas yang cocok dan harganya masuk uang saku.</p>
+<div style="font-weight:600">Rani <span style="font-weight:400;color:#46524D">· Mahasiswa</span></div>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#F3F3EE;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
+<p style="margin:0;font-size:17px">Awalnya takut ke gym sendirian. Dapat rekomendasi kelas pemula dan trainer yang sabar, sekarang jadi rutin.</p>
+<div style="font-weight:600">Sinta <span style="font-weight:400;color:#46524D">· Pemula</span></div>
+</div>
+<div style="flex:1 1 300px;min-width:0;background:#F3F3EE;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:16px;box-sizing:border-box">
+<p style="margin:0;font-size:17px">Jadwalku padat sepulang kerja. Bisa bandingkan paket lalu langsung booking lewat Instagram itu praktis banget.</p>
+<div style="font-weight:600">Dimas <span style="font-weight:400;color:#46524D">· Pekerja</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section id="daftar" style="background:#BBF26E;color:#131A17;padding:96px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:720px">
+<span style="font-size:14px;font-weight:700;letter-spacing:.06em">JOIN FITMATCH</span>
+<h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(36px,5.4vw,64px);line-height:1.05;letter-spacing:-.02em">Your Fitness Journey Starts Here.</h2>
+<p style="margin:0;font-size:18px">Daftar ke FITMATCH, lalu pesan jadwal kelas atau sesi trainer langsung lewat Instagram kami.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<a class="btn" href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:14px;background:#131A17;color:#BBF26E;text-decoration:none;font-weight:600;font-size:17px;box-sizing:border-box">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg>
+Booking via Instagram
+</a>
+<a class="btn" href="#form-daftar" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 32px;border-radius:14px;background:#FFFFFF;color:#131A17;border:2px solid #131A17;text-decoration:none;font-weight:600;font-size:17px;box-sizing:border-box">Daftar ke FITMATCH</a>
+<a class="btn" href="https://wa.me/6282143124355" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 32px;border-radius:14px;background:#2DD4E8;color:#131A17;text-decoration:none;font-weight:600;font-size:17px;box-sizing:border-box">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4.2A8 8 0 1 1 8.3 18.8z"></path></svg>
+Chat WhatsApp
+</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;margin-top:8px">
+<div style="flex:1 1 260px;min-width:0;background:rgba(19,26,23,.08);border-radius:20px;padding:22px;box-sizing:border-box"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">1. Daftar</div><div style="font-size:15px;margin-top:6px">Isi form pendaftaran FITMATCH.</div></div>
+<div style="flex:1 1 260px;min-width:0;background:rgba(19,26,23,.08);border-radius:20px;padding:22px;box-sizing:border-box"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">2. Pilih kelas atau trainer</div><div style="font-size:15px;margin-top:6px">Gunakan Match Your Goal untuk menemukan yang cocok.</div></div>
+<div style="flex:1 1 260px;min-width:0;background:rgba(19,26,23,.08);border-radius:20px;padding:22px;box-sizing:border-box"><div style="font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px">3. Booking via Instagram</div><div style="font-size:15px;margin-top:6px">Kirim pesan dan amankan jadwalmu.</div></div>
+</div>
+
+<div id="form-daftar" style="background:#131A17;color:#F3F3EE;border-radius:28px;padding:32px;display:flex;flex-wrap:wrap;gap:32px;box-sizing:border-box;scroll-margin-top:24px">
+<div style="flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;font-weight:600;letter-spacing:.06em;color:#BBF26E">FORM PENDAFTARAN</span>
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:32px;line-height:1.15;color:#FFFFFF">Daftar ke FITMATCH</h3>
+<p style="margin:0;color:#C9D3CE;font-size:16px">Isi data singkat ini. Setelah dikirim, WhatsApp terbuka dengan pesan yang sudah terisi, tinggal tekan kirim.</p>
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="f-nama" style="font-size:14px;font-weight:600;color:#D5DDD9">Nama lengkap</label>
+<input id="f-nama" type="text" autocomplete="name" style="min-height:48px;border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:0 14px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box">
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="f-wa" style="font-size:14px;font-weight:600;color:#D5DDD9">Nomor WhatsApp</label>
+<input id="f-wa" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" style="min-height:48px;border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:0 14px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box">
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<label for="f-tujuan" style="font-size:14px;font-weight:600;color:#D5DDD9">Tujuan olahraga</label>
+<select id="f-tujuan" style="min-height:48px;border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:0 10px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box">
+<option value="">Pilih tujuan</option>
+<option value="Menurunkan berat badan">Menurunkan berat badan</option>
+<option value="Meningkatkan massa otot">Meningkatkan massa otot</option>
+<option value="Meningkatkan fleksibilitas">Meningkatkan fleksibilitas</option>
+<option value="Menjaga kebugaran">Menjaga kebugaran</option>
+<option value="Memulai dari nol">Memulai dari nol</option>
+<option value="Latihan privat di rumah">Latihan privat di rumah</option>
+</select>
+</div>
+<div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
+<label for="f-paket" style="font-size:14px;font-weight:600;color:#D5DDD9">Paket</label>
+<select id="f-paket" style="min-height:48px;border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:0 10px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box">
+<option value="">Pilih paket</option>
+<option value="Harian">Harian</option>
+<option value="Bulanan">Bulanan</option>
+<option value="3 Bulan">3 Bulan</option>
+<option value="Privat / Home Visit">Privat / Home Visit</option>
+<option value="Belum tahu, mohon rekomendasi">Belum tahu, mohon rekomendasi</option>
+</select>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="f-catatan" style="font-size:14px;font-weight:600;color:#D5DDD9">Catatan (opsional)</label>
+<textarea id="f-catatan" rows="3" placeholder="Contoh: lebih suka kelas pagi, area dekat kampus" style="border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:12px 14px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box;resize:vertical"></textarea>
+</div>
+<div id="formError" hidden role="alert" style="color:#FFB4A8;font-size:14px;font-weight:600">Nama dan nomor WhatsApp wajib diisi.</div>
+<button type="button" id="submitBtn" style="min-height:54px;border-radius:14px;border:none;background:#BBF26E;color:#131A17;font-family:Inter,system-ui,sans-serif;font-size:17px;font-weight:600;cursor:pointer">Kirim pendaftaran via WhatsApp</button>
+<div id="formSent" hidden style="font-size:14px;color:#C9D3CE">Jika WhatsApp tidak terbuka otomatis, <a id="sentLink" href="#" target="_blank" rel="noopener" style="color:#2DD4E8;font-weight:600">klik di sini</a>.</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:#131A17;padding:40px 0">
+<div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;box-sizing:border-box">
+<div style="display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;color:#FFFFFF">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#BBF26E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"></rect><polyline points="7 14 10 11 13 14 17 9"></polyline></svg>
+FITMATCH
+</div>
+<div style="color:#B7C2BD;font-size:14px">Find Your Fitness Match. Discover classes. Meet trainers. Move better.</div>
+<a href="https://instagram.com/fitmatch_together" target="_blank" rel="noopener" style="color:#2DD4E8;font-size:14px;font-weight:600;text-decoration:none">@fitmatch_together</a>
+<a href="https://wa.me/6282143124355" target="_blank" rel="noopener" style="color:#2DD4E8;font-size:14px;font-weight:600;text-decoration:none">WhatsApp: 0821-4312-4355</a>
+</div>
+</footer>
+
+</div>
+<script>
+(function () {
+  var data = [
+      { id: 'turun', label: 'Menurunkan berat badan', title: 'Bakar kalori dengan latihan yang menantang', desc: 'Kombinasi kardio dan latihan intensitas tinggi membantu tubuh membakar energi lebih banyak.', classes: ['HIIT', 'Indoor Cycling', 'Zumba'], trainer: 'Trainer dengan spesialisasi kardio dan penurunan berat badan.', place: 'Gym dengan area kardio atau studio kelas kelompok.' },
+      { id: 'otot', label: 'Meningkatkan massa otot', title: 'Bangun kekuatan dengan program terarah', desc: 'Latihan beban yang progresif dan pendampingan trainer membantu otot berkembang dengan aman.', classes: ['Strength Training', 'Gym Membership'], trainer: 'Personal trainer dengan fokus strength dan muscle building.', place: 'Gym dengan peralatan beban yang lengkap.' },
+      { id: 'lentur', label: 'Meningkatkan fleksibilitas', title: 'Lebih lentur, lebih nyaman bergerak', desc: 'Gerakan yang mengalir dan peregangan terarah menjaga tubuh tetap luwes dan seimbang.', classes: ['Hatha Yoga', 'Vinyasa Yoga', 'Mat Pilates'], trainer: 'Instruktur yoga atau pilates bersertifikat.', place: 'Studio yoga atau pilates yang tenang.' },
+      { id: 'bugar', label: 'Menjaga kebugaran', title: 'Tetap aktif dengan cara yang menyenangkan', desc: 'Variasi kelas yang seru membantu kamu konsisten tanpa merasa bosan.', classes: ['Dance Fitness', 'Reformer Pilates', 'Zumba'], trainer: 'Instruktur kelas kelompok yang energik.', place: 'Studio kebugaran dengan jadwal kelas yang fleksibel.' },
+      { id: 'nol', label: 'Memulai dari nol', title: 'Mulai pelan, tetap pasti', desc: 'Kelas pemula dan pendampingan privat membuat langkah pertamamu terasa lebih mudah.', classes: ['Beginner Yoga', 'Mat Pilates'], trainer: 'Personal trainer privat yang sabar membimbing pemula.', place: 'Studio atau gym yang ramah pemula.' },
+      { id: 'rumah', label: 'Trainer datang ke rumah', title: 'Latihan privat tanpa keluar rumah', desc: 'Trainer datang ke rumahmu, jadi kamu bisa berlatih dengan program personal tanpa perjalanan ke gym.', classes: ['Personal Training di Rumah', 'Strength Training', 'Yoga atau Pilates Privat'], trainer: 'Personal trainer home visit, program disesuaikan target dan jadwalmu.', place: 'Di rumahmu atau lokasi pilihanmu, tanpa perlu ke gym.' }
+    ];
+  var pdata = [
+      { id: 'harian', label: 'HARIAN', price: 'Mulai Rp20.000', note: 'Per kunjungan, cocok untuk mencoba tempat baru.', title: 'Paket Harian', desc: 'Tanpa komitmen. Cocok untuk mencoba tempat dan suasananya sebelum memilih paket yang lebih panjang.', rows: [
+        { place: 'I Club Gym', note: 'Buka 06.00–22.00 · Jl. Bali No. 17', price: 'Rp22.000' },
+        { place: '212 Muscle Art', note: 'Perkiraan · Jl. Letkol Suwarno No. 33', price: 'Rp25.000' },
+        { place: 'FitDay Studio', note: 'Biaya harian · studio khusus perempuan', price: 'Rp150.000' }
+      ] },
+      { id: 'bulanan', label: 'BULANAN', price: 'Mulai Rp120.000', note: 'Per bulan, sampai Rp450.000 tergantung fasilitas dan kelas.', title: 'Paket Bulanan', desc: 'Pilihan paling umum untuk membangun kebiasaan olahraga dengan akses rutin ke gym dan kelas.', rows: [
+        { place: '212 Muscle Art', note: 'Perkiraan · bulan pertama Rp200.000', price: 'Rp120.000' },
+        { place: 'I Club Gym', note: '11 trainer bersertifikat', price: 'Rp250.000' },
+        { place: 'Elite Gym Madiun', note: 'Personal trainer, kelas Muay Thai', price: 'Rp250.000' },
+        { place: 'FitDay Studio', note: 'Pilates, yoga, zumba · pendaftaran Rp100.000', price: 'Rp450.000' }
+      ] },
+      { id: 'tiga', label: '3 BULAN', price: 'Mulai Rp500.000', note: 'Lebih hemat untuk latihan rutin, sampai Rp1.050.000.', title: 'Paket 3 Bulan', desc: 'Lebih hemat dibanding bayar bulanan untuk kamu yang siap konsisten lebih lama.', rows: [
+        { place: 'I Club Gym', note: 'Lebih hemat dari 3x bulanan', price: 'Rp500.000' },
+        { place: 'Elite Gym Madiun', note: 'Tanpa biaya pendaftaran', price: 'Rp600.000' },
+        { place: 'FitDay Studio', note: 'Pilates, yoga, zumba, kolam renang', price: 'Rp1.050.000' }
+      ] },
+      { id: 'privat', label: 'PRIVAT / HOME VISIT', price: 'Tanya harga', note: 'Trainer privat di gym atau datang ke rumahmu.', title: 'Paket Privat & Home Visit', desc: 'Latihan satu lawan satu dengan trainer, bisa di gym atau di rumahmu. Program disesuaikan dengan target dan jadwalmu. Harga menyesuaikan trainer, lokasi, dan jumlah sesi, jadi tanyakan dulu lewat WhatsApp.', rows: [
+        { place: 'Personal trainer di gym', note: 'Privat atau kelompok kecil, tersedia di Elite Gym dan I Club Gym', price: 'Tanya harga' },
+        { place: 'Trainer datang ke rumah', note: 'Home visit sesuai jadwal dan lokasimu', price: 'Tanya harga' },
+        { place: 'Sesi privat bersama teman', note: 'Latihan berdua atau berkelompok kecil di rumah', price: 'Tanya harga' }
+      ] }
+    ];
+  var WA = '6282143124355';
+  var goal = 'turun', pkg = 'bulanan';
+  function $(id) { return document.getElementById(id); }
+  function el(tag, css, text) {
+    var e = document.createElement(tag);
+    if (css) e.style.cssText = css;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+
+  function renderGoals() {
+    var box = $('goalButtons');
+    box.textContent = '';
+    var base = 'display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;cursor:pointer;';
+    var on = base + 'background:#BBF26E;color:#131A17;border:1.5px solid #BBF26E;';
+    var off = base + 'background:transparent;color:#F3F3EE;border:1.5px solid rgba(243,243,238,.3);';
+    data.forEach(function (d) {
+      var b = el('button', d.id === goal ? on : off, d.label);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', d.id === goal ? 'true' : 'false');
+      b.onclick = function () { goal = d.id; render(); };
+      box.appendChild(b);
+    });
+    var sel = data.filter(function (d) { return d.id === goal; })[0] || data[0];
+    $('curTitle').textContent = sel.title;
+    $('curDesc').textContent = sel.desc;
+    $('curTrainer').textContent = sel.trainer;
+    $('curPlace').textContent = sel.place;
+    var cl = $('curClasses');
+    cl.textContent = '';
+    sel.classes.forEach(function (n) {
+      cl.appendChild(el('span', 'padding:8px 16px;border-radius:999px;background:rgba(45,212,232,.14);color:#7DE8F5;font-size:15px;font-weight:500', n));
+    });
+  }
+
+  function renderPackages() {
+    var box = $('pkgButtons');
+    box.textContent = '';
+    var pbase = 'flex:1 1 240px;min-width:0;text-align:left;cursor:pointer;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box;font-family:Inter,system-ui,sans-serif;line-height:1.5;';
+    pdata.forEach(function (d) {
+      var s = d.id === pkg;
+      var b = el('button', pbase + (s ? 'background:#BBF26E;color:#131A17;border:2px solid #BBF26E;' : 'background:#1B2520;color:#FFFFFF;border:2px solid rgba(243,243,238,.12);'));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', s ? 'true' : 'false');
+      b.appendChild(el('span', 'font-size:14px;font-weight:600;letter-spacing:.06em;color:' + (s ? '#131A17' : '#2DD4E8') + ';', d.label));
+      b.appendChild(el('span', "font-family:'Space Grotesk',sans-serif;font-size:34px;font-weight:700;color:" + (s ? '#131A17' : '#FFFFFF') + ';', d.price));
+      b.appendChild(el('span', 'font-size:15px;color:' + (s ? '#131A17' : '#C9D3CE') + ';', d.note));
+      b.appendChild(el('span', 'font-size:14px;font-weight:600;margin-top:auto;color:' + (s ? '#131A17' : '#BBF26E') + ';', s ? 'Detail ditampilkan di bawah' : 'Lihat detail dan daftar'));
+      b.onclick = function () { pkg = d.id; render(); };
+      box.appendChild(b);
+    });
+    var sel = pdata.filter(function (d) { return d.id === pkg; })[0] || pdata[1];
+    $('detTitle').textContent = sel.title;
+    $('detDesc').textContent = sel.desc;
+    $('detWa').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Halo FITMATCH, saya ingin daftar ' + sel.title + '. Mohon info tempat, jadwal, dan cara pendaftarannya.');
+    var rows = $('detRows');
+    rows.textContent = '';
+    sel.rows.forEach(function (r) {
+      var row = el('div', 'display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:14px 16px;border-radius:16px;background:#131A17');
+      var left = el('div', 'min-width:0');
+      left.appendChild(el('div', 'font-weight:600;color:#FFFFFF', r.place));
+      left.appendChild(el('div', 'font-size:14px;color:#B7C2BD', r.note));
+      row.appendChild(left);
+      row.appendChild(el('div', "font-family:'Space Grotesk',sans-serif;font-weight:700;color:#BBF26E;white-space:nowrap", r.price));
+      rows.appendChild(row);
+    });
+  }
+
+  function render() { renderGoals(); renderPackages(); }
+  render();
+
+  $('submitBtn').onclick = function () {
+    var nama = $('f-nama').value.trim();
+    var wa = $('f-wa').value.trim();
+    if (!nama || !wa) { $('formError').hidden = false; return; }
+    $('formError').hidden = true;
+    var msg = 'Halo FITMATCH, saya ingin mendaftar.\nNama: ' + nama +
+      '\nWhatsApp: ' + wa +
+      '\nTujuan: ' + ($('f-tujuan').value || '-') +
+      '\nPaket: ' + ($('f-paket').value || '-') +
+      '\nCatatan: ' + ($('f-catatan').value.trim() || '-');
+    var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    $('sentLink').href = url;
+    $('formSent').hidden = false;
+    window.open(url, '_blank', 'noopener');
+  };
+})();
+</script>
+</body>
+</html>
