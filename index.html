@@ -456,6 +456,7 @@ Chat WhatsApp
 <option value="Menjaga kebugaran">Menjaga kebugaran</option>
 <option value="Memulai dari nol">Memulai dari nol</option>
 <option value="Latihan privat di rumah">Latihan privat di rumah</option>
+<option value="Lainnya (lihat catatan)">Lainnya (tuliskan di catatan)</option>
 </select>
 </div>
 <div style="flex:1 1 200px;min-width:0;display:flex;flex-direction:column;gap:6px">
@@ -469,6 +470,17 @@ Chat WhatsApp
 <option value="Belum tahu, mohon rekomendasi">Belum tahu, mohon rekomendasi</option>
 </select>
 </div>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<label for="f-tempat" style="font-size:14px;font-weight:600;color:#D5DDD9">Tempat gym (opsional)</label>
+<select id="f-tempat" style="min-height:48px;border-radius:12px;border:1.5px solid rgba(243,243,238,.25);background:#1B2520;color:#F3F3EE;padding:0 10px;font-family:Inter,system-ui,sans-serif;font-size:16px;width:100%;box-sizing:border-box">
+<option value="">Pilih tempat (boleh dikosongkan)</option>
+<option value="I Club Gym">I Club Gym</option>
+<option value="Elite Gym Madiun">Elite Gym Madiun</option>
+<option value="FitDay Studio">FitDay Studio</option>
+<option value="212 Muscle Art">212 Muscle Art</option>
+<option value="Lainnya (lihat catatan)">Lainnya (tuliskan di catatan)</option>
+</select>
 </div>
 <div style="display:flex;flex-direction:column;gap:6px">
 <label for="f-catatan" style="font-size:14px;font-weight:600;color:#D5DDD9">Catatan (opsional)</label>
@@ -609,6 +621,7 @@ FITMATCH
       '\nWhatsApp: ' + wa +
       '\nTujuan: ' + ($('f-tujuan').value || '-') +
       '\nPaket: ' + ($('f-paket').value || '-') +
+      '\nTempat: ' + ($('f-tempat').value || '-') +
       '\nCatatan: ' + ($('f-catatan').value.trim() || '-');
     var url = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
     $('sentLink').href = url;
